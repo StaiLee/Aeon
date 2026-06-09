@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="Aeon" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/languages/top/StaiLee/Aeon?style=for-the-badge&color=b98cff&logoColor=white" alt="badge"/>
+  <img src="https://img.shields.io/github/license/StaiLee/Aeon?style=for-the-badge&color=684A95&label=LICENSE" alt="badge"/>
+  <img src="https://img.shields.io/github/stars/StaiLee/Aeon?style=for-the-badge&logo=github&color=e3b341&label=STARS" alt="badge"/>
+</p>
+
 # Aeon - Bot Discord MMORPG
 
 Aeon est un bot Discord captivant, plongeant les utilisateurs dans un monde fantastique d'aventure et de choix. Avec des fonctionnalités inspirées des jeux de rôle en ligne massivement multijoueurs (MMORPG), Aeon offre une expérience immersive où chaque joueur peut personnaliser son aventure.
