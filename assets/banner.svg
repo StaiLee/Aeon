@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" font-family="ui-monospace,'Courier New',monospace">
+  <defs><radialGradient id="rune" cx="0.5" cy="0.5"><stop offset="0%" stop-color="#b98cff" stop-opacity="0.5"/><stop offset="100%" stop-color="#b98cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ag" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#b98cff"/><stop offset="100%" stop-color="#f0c060"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#b98cff"/><stop offset="100%" stop-color="#f0c060"/></linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="#0f0a1e"/>
+  <rect x="1.5" y="1.5" width="1197" height="257" rx="15" fill="none" stroke="url(#bd)" stroke-width="2"/>
+  <circle cx="1090" cy="130" r="80" fill="url(#rune)"/><circle cx="1090" cy="130" r="58" fill="none" stroke="#f0c060" stroke-width="2" opacity="0.7"/><circle cx="1090" cy="130" r="44" fill="none" stroke="#b98cff" stroke-width="1.5" opacity="0.6"/><line x1="1090" y1="130" x2="1134.0" y2="130.0" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><line x1="1090" y1="130" x2="1112.0" y2="168.1" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><line x1="1090" y1="130" x2="1068.0" y2="168.1" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><line x1="1090" y1="130" x2="1046.0" y2="130.0" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><line x1="1090" y1="130" x2="1068.0" y2="91.9" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><line x1="1090" y1="130" x2="1112.0" y2="91.9" stroke="#f0c060" stroke-width="1.5" opacity="0.5"/><g stroke="#e8d6ff" stroke-width="3" fill="none"><line x1="1090" y1="96" x2="1090" y2="168"/><line x1="1074" y1="150" x2="1106" y2="150"/></g>
+  
+  <text x="82" y="140" font-size="58" font-weight="700" fill="url(#ag)" letter-spacing="1">AEON</text>
+  <text x="84" y="178" font-size="22" font-weight="600" fill="#e8d6ff">Discord MMORPG Bot</text>
+  <text x="84" y="208" font-size="15" fill="#c9a8ff">&#8227; Choose a class &#183; quest &#183; duel &#183; conquer</text>
+</svg>
